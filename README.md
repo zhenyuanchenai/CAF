@@ -6,12 +6,16 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2611.11824">Paper (arXiv)</a> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2611.11824"><img src="https://img.shields.io/badge/arXiv-2611.11824-B31B1B?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv paper"></a> &nbsp;
+  <a href="https://huggingface.co/ZhenyuanChen/CAF"><img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face models"></a> &nbsp;
+  <a href="#training-logs"><img src="https://img.shields.io/badge/GitHub-Training%20Logs-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Training logs"></a>
+</p>
+
+<p align="center">
   <a href="#installation">Installation</a> &nbsp;·&nbsp;
   <a href="#model-zoo">Models &amp; Assets</a> &nbsp;·&nbsp;
   <a href="#imagenet-to-target-transfer">Transfer</a> &nbsp;·&nbsp;
   <a href="#base-to-new-generalization">Base-to-New</a> &nbsp;·&nbsp;
-  <a href="#training-logs">Training Logs</a> &nbsp;·&nbsp;
   <a href="#citation">Citation</a>
 </p>
 
@@ -36,13 +40,13 @@ All commands run from the repository root. The code follows the
 
 ## Model zoo
 
-The five release packages are available from either mirror. Open the folder
-and select the package by its filename.
+Select the archive for your experiment by filename from any of these sources.
 
-| Region | Download mirror | Access code |
-|:--|:--|:--:|
-| China / 中国 | [Baidu Netdisk / 百度网盘](https://pan.baidu.com/s/1N8m1WrvD2FHx7qnspi7qoA?pwd=j3wc) | `j3wc` |
-| Other regions | [Google Drive](https://drive.google.com/drive/folders/13Qb29zphKBotgyRMZR7fAWJJq3V3VTtk?usp=sharing) | — |
+| Download source | Access code |
+|:--|:--:|
+| [Hugging Face](https://huggingface.co/ZhenyuanChen/CAF/tree/main) | — |
+| [Baidu Netdisk / 百度网盘](https://pan.baidu.com/s/1N8m1WrvD2FHx7qnspi7qoA?pwd=j3wc) | `j3wc` |
+| [Google Drive](https://drive.google.com/drive/folders/13Qb29zphKBotgyRMZR7fAWJJq3V3VTtk?usp=sharing) | — |
 
 | Package | Contents |
 |:--|:--|
@@ -222,7 +226,7 @@ Detailed original logs are included in the repository for direct browsing.
 The [complete log index](logs/README.md) links to every run's per-update
 `metrics_epoch*.jsonl`, per-epoch history, model provenance and exported
 evaluation counts. `CAF_logs.zip` provides the same log tree for bulk download
-through either mirror above.
+from the download sources above.
 
 ## Reproducibility
 
